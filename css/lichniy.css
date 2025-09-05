@@ -1,0 +1,106 @@
+.head{
+    background-image: url(../img/first-screen.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100vh;
+}
+.lichniykrish{
+    width: 416px;
+    height: 572px;
+    opacity: 1;
+    margin: 0 auto;
+    background-color: var(--jonka);
+}
+.logo{
+
+    padding-top: 70px;
+    padding-left: 0px;
+}
+.chiqish{
+    padding-bottom: 70px;
+    margin-left: 100px;
+}
+
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  background: var(--qora);
+  color:var(--dumbil);
+  padding: 30px;
+  width: 420px;
+  border-radius: 4px;
+  position: relative;
+  text-align: center;
+}
+.close {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 28px;
+  color: var(--jaska);
+  cursor: pointer;
+}
+
+
+.logo {
+  font-family: 'Arial Black', sans-serif;
+  font-size: 32px;
+  color: var(--jaska);
+  margin-bottom: 10px;
+}
+
+
+.title {
+  font-size: 18px;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+form input {
+  padding: 12px;
+  border: 1px solid var(--ola);
+  background: transparent;
+  color: var(--dumbil);
+  font-size: 16px;
+  outline: none;
+}
+
+form input::placeholder {
+  color: var(--ola);
+}
+
+.row {
+  display: flex;
+  gap: 15px;
+}
+
+
+.btn {
+  background: var(--jaska);
+  color: var(--dumbil);
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--jaska);
+}
